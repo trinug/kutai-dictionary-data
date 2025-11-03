@@ -1,0 +1,187 @@
+<xml>
+	<pack><!--level 0-->
+		<word>TERITORIAL</word><reveal>15</reveal><grid>5</grid><hint>Didasarkan kekuasaan atas wilayahnya</hint>
+		<word>DEKLARASI</word><reveal>15</reveal><grid>5</grid><hint>Syarat pengakuan dari negara lain</hint>
+		<word>EKSTRATERITORIAL</word><reveal>15</reveal><grid>5</grid><hint>Kekuasaan negara untuk melindungi warga negaranya</hint>
+		<word>EGALITY RIGHTS</word><reveal>15</reveal><grid>5</grid><hint>Kesetaraan pembuat perjanjian internasional</hint><!--4-->
+		<word>COURTESY</word><reveal>15</reveal><grid>5</grid><hint>Mewajibkan pihak dalam perjanjian saling menghormati</hint><!--4-->
+	</pack>
+	<packKutai><!--level 1-->
+    <word>KAWAH</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Kuali — Wadah besar dari logam untuk memasak dalam jumlah banyak.</hint>
+
+    <word>LADING</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Pisau — Alat potong dengan bilah tajam yang digunakan untuk mengiris atau membelah.</hint>
+
+    <word>MENDI</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Mandi — Kegiatan membersihkan tubuh dengan air untuk menjaga kebersihan.</hint>
+    <!--3-->
+
+    <word>MERIAN</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Sore/Senja — Waktu menjelang malam saat matahari mulai terbenam.</hint>
+
+    <word>PEGAT</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Potong — Tindakan memisahkan sesuatu menjadi bagian-bagian dengan alat atau kekuatan.</hint>
+    <!--5-->
+    </packKutai>
+  
+    <packKutai><!--level 2-->
+    <word>PEROT</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Perut — Bagian tubuh antara dada dan pinggul tempat organ pencernaan berada.</hint>
+
+    <word>SANGA</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Goreng — Metode memasak dengan minyak panas di atas wajan.</hint>
+
+    <word>SELOAR</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Celana — Pakaian penutup tubuh bagian bawah yang memiliki dua lubang untuk kaki.</hint>
+    <!--8-->
+
+    <word>SERUDUNG</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Kerudung — Kain penutup kepala yang biasa dipakai perempuan untuk menutup aurat.</hint>
+
+    <word>SUNGUT</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Mulut — Bagian tubuh yang digunakan untuk berbicara, makan, dan mengunyah.</hint>
+    <!--10-->
+    </packKutai>
+  
+    <packKutai><!--level 3-->
+
+    <word>MERISTA</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Nestapa — Keadaan sangat sedih atau menderita akibat musibah atau kehilangan.</hint>
+
+    <word>AER</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Air — Cairan penting untuk kehidupan yang digunakan untuk minum, mandi, dan keperluan lainnya.</hint>
+    <!--12-->
+
+    <word>BAHAS</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Sakit — Keadaan tubuh yang mengalami gangguan kesehatan atau rasa nyeri.</hint>
+
+    <word>BUJUR</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Betul — Ungkapan untuk menyatakan kebenaran atau persetujuan terhadap sesuatu.</hint>
+
+    <word>BENUA</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Negara — Wilayah yang memiliki pemerintahan, rakyat, dan kedaulatan sendiri.</hint>
+    <!--15-->
+    </packKutai>
+  
+    <packKutai><!--level 4-->
+
+    <word>BUTING</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Buah — Bagian tumbuhan yang biasanya dapat dimakan dan mengandung biji.</hint>
+
+    <word>ELAT</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Lidah — Organ dalam mulut yang berfungsi untuk mengecap rasa dan membantu berbicara.</hint>
+
+    <word>GORENG</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Tidur — Keadaan istirahat alami tubuh ketika tidak sepenuhnya sadar.</hint>
+    <!--18-->
+
+    <word>GUBANG</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Sampan — Perahu kecil tradisional yang digunakan untuk menyusuri sungai atau danau.</hint>
+
+    <word>JABAU</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Singkong — Tumbuhan umbi yang digunakan sebagai bahan makanan pokok atau olahan.</hint>
+    <!--20-->
+    </packKutai>
+  
+    <packKutai><!--level 5-->
+      
+    <word>KARASIK</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Pasir — Bahan butiran halus hasil pelapukan batu yang sering ditemukan di sungai atau pantai.</hint>
+
+    <word>TEDONG</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Ular — Hewan melata tidak berkaki yang bergerak dengan cara meluncur.</hint>
+
+    <word>TEPAS</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Cuci — Kegiatan membersihkan sesuatu menggunakan air, sabun, atau bahan lainnya.</hint>
+    <!--23-->
+
+    <word>MUYAK</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Bosan — Perasaan jenuh karena terlalu sering melakukan hal yang sama atau menunggu terlalu lama.</hint>
+
+    <word>UYAH</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Garam — Bumbu dasar yang memberikan rasa asin pada makanan.</hint>
+    <!--25-->
+    </packKutai>
+  
+    <packKutai><!--level 6-->
+      
+    <word>WAYAH</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Waktu — Ukuran atau satuan untuk menentukan berlangsungnya suatu peristiwa.</hint>
+
+    <word>TUTUK</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Tumbuk — Proses menghancurkan atau menghaluskan sesuatu dengan cara dipukul menggunakan alu.</hint>
+
+    <word>TULAK</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Berangkat/Pergi — Tindakan meninggalkan suatu tempat untuk menuju tempat lain.</hint>
+    <!--28-->
+
+    <word>PARAK</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Dekat — Berjarak pendek dari suatu titik atau lokasi.</hint>
+
+    <word>PAYAU</word>
+    <reveal>15</reveal>
+    <grid>5</grid>
+    <hint>Rusa — Hewan berkaki empat dengan tanduk yang hidup di hutan atau padang rumput.</hint>
+    <!--30-->
+  </packKutai>
+  
+</xml>
