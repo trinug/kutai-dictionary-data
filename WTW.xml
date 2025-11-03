@@ -1,4 +1,4 @@
-<xml>
+<data version="2">
 	<pack><!--level 0-->
 		<word>TERITORIAL</word><reveal>15</reveal><grid>5</grid><hint>Didasarkan kekuasaan atas wilayahnya</hint>
 		<word>DEKLARASI</word><reveal>15</reveal><grid>5</grid><hint>Syarat pengakuan dari negara lain</hint>
@@ -184,4 +184,5 @@
     <!--30-->
   </packKutai>
   
-</xml>
+
+</data>
